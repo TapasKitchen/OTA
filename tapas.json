@@ -1,3 +1,19 @@
 {
-  "response": []
+  "response": [
+    {
+      "maintainer": "rjriajul",
+      "oem": "Xiaomi",
+      "device": "tapas",
+      "filename": "Lunaris-AOSP-tapas-Community-3.15-GMS-2026122620.zip",
+      "download": "https://downloads.sourceforge.net/project/tapaskitchen/Lunaris/3.15/Lunaris-AOSP-tapas-Community-3.15-GMS-2026122620.zip",
+      "timestamp": 1798316682,
+      "md5": "4f6a0724c96ab3b1081541e0eca32dbb",
+      "sha256": "ec4c4f134c8b73ce360754a745697e6888ba5f27ce409c2da1e6ec61cf0d2c17",
+      "size": 2517617348,
+      "version": "3.15",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36,
+      "buildtype": "user"
+    }
+  ]
 }
