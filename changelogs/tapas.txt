@@ -1,20 +1,24 @@
 Lunaris 3.15 update for the Redmi Note 12 4G (tapas)
 
 Fixed
-- Calls had no sound after some restarts, until the phone was restarted again.
-- Camera: Documents mode saves the photo now. Before, the photo was deleted.
-- Camera: Short video has the right picture, without green lines at the bottom.
-- Wallpaper & style crashed when you opened the wallpapers.
-- The home screen could crash when you switched apps quickly.
-- With 3-button navigation, Back and Recents were swapped in one of the two sideways positions.
-- Phones for India: wired headphones are as loud as on Xiaomi's system. They were quieter before.
+- Alarms and ringtones play on the speaker and on wired earphones at the same time. Before, the earphones could fail.
+- The refresh rate you choose in Settings stays after a restart. 90 Hz is in the list now.
+- Mobile data no longer changes back to the other SIM after a restart.
+- Apple Lossless (ALAC) music plays in the phone's own player.
+- Restoring app backups: a failed or stopped restore no longer loses app data.
+- Phones for India and Latin America show their own model number.
+- The hotspot no longer offers 6 GHz, which this phone does not have.
 
 Changed
-- More room for apps in the background.
-- Fewer apps are closed right after a restart.
-- Wi-Fi downloads from far away servers can be faster.
-- The phone turns off when the battery reaches 58 °C, as on Xiaomi's system. Before, it was 68 °C.
-- The Dirac sound page is gone, because it could break the sound. Use Dolby Atmos in Settings instead.
+- Blur is off by default for a smoother phone. If you never changed it yourself, this update turns it off once. You can turn it on in Settings > Display > Allow window-level blurs.
+- Sync and backups no longer pause when the phone is only warm, as on Xiaomi's system.
+- If the Wi-Fi driver does not load at the start, the phone tries again.
+- Dhaka is in the time zone list of the setup screen.
 
-Tip
-- If the home screen or the notification panel stutters, turn off Settings > Display > Allow window-level blurs. Blur is on by default.
+New from Lunaris
+- A larger media player for the lock screen. It is off by default.
+- A new lock screen editor with a live preview.
+- Motion cues, with a page in Settings and a quick settings tile.
+- Multi Audio also works with wired headphones.
+- New call screen styles in the phone app.
+- App lock and hidden apps work more reliably.
